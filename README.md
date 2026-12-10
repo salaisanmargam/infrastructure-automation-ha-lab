@@ -133,6 +133,13 @@ These endpoints are available when their corresponding local services are runnin
 Repository Structure
 infrastructure-automation-ha-lab/
 |
+|-- ansible/
+|   |-- inventory/
+|   |   |-- hosts.ini
+|   |
+|   |-- playbooks/
+|       |-- install-nginx.yml
+|
 |-- employee-app/
 |   |-- app.py
 |   |-- Dockerfile
