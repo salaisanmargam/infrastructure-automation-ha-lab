@@ -26,3 +26,6 @@ __pycache__/
 
 # Old local application backup
 employee-app/app_backup.py
+
+# Local project evidence - do not upload
+evidence/
