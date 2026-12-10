@@ -1,0 +1,28 @@
+﻿# Vagrant and VirtualBox local data
+.vagrant/
+VMs/
+Vagrant-Data/
+
+# Database backups
+backups/
+*.dump
+*.sql
+
+# Terraform local data and state
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/crash.log
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.log
+
+# Old local application backup
+employee-app/app_backup.py
